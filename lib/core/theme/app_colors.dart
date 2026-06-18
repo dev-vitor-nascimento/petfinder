@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Petfinder color palette (Material 3 — source teal #006A6A).
+/// App color palette (Material 3 — source teal #006A6A).
 ///
 /// For UI usage, prefer `Theme.of(context).colorScheme`.
 /// These constants exist to build the [ColorScheme] in [AppTheme].

@@ -3,7 +3,7 @@ import 'package:petfinder/core/theme/app_colors.dart';
 import 'package:petfinder/core/theme/app_text_styles.dart';
 import 'package:petfinder/core/theme/app_theme_extensions.dart';
 
-/// Petfinder theme (Material 3 — source teal #006A6A).
+/// App theme (Material 3 — source teal #006A6A).
 ///
 /// Colors: `Theme.of(context).colorScheme`.
 /// Typography: `Theme.of(context).textTheme`.

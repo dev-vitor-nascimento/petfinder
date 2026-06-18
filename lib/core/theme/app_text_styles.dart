@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Petfinder typographic scale following the Material 3 type scale.
+/// App typographic scale following the Material 3 type scale.
 ///
 /// Base font: Roboto (Flutter/Material default font).
 /// For UI usage, prefer `Theme.of(context).textTheme`.

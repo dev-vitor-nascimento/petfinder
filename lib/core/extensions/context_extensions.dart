@@ -9,6 +9,8 @@ extension ThemeContextExtensions on BuildContext {
 
   ColorScheme get colors => Theme.of(this).colorScheme;
 
+  bool get isDark => Theme.of(this).brightness == Brightness.dark;
+
   TextTheme get textStyles => Theme.of(this).textTheme;
 
   AppSpacingTheme get spacing =>

@@ -1,4 +1,4 @@
-/// Petfinder border radius scale (Material 3 shape scale).
+/// App border radius scale (Material 3 shape scale).
 ///
 /// Accessible via `Theme.of(context)` through [AppRadiusTheme].
 class AppRadius {

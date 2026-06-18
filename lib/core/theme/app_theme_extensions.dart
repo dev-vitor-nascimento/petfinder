@@ -62,14 +62,14 @@ class AppSpacingTheme extends ThemeExtension<AppSpacingTheme> {
   AppSpacingTheme lerp(ThemeExtension<AppSpacingTheme>? other, double t) {
     if (other is! AppSpacingTheme) return this;
     return AppSpacingTheme(
-      s2: lerpDouble(s2, other.s2, t),
-      s4: lerpDouble(s4, other.s4, t),
-      s8: lerpDouble(s8, other.s8, t),
-      s12: lerpDouble(s12, other.s12, t),
-      s16: lerpDouble(s16, other.s16, t),
-      s24: lerpDouble(s24, other.s24, t),
-      s32: lerpDouble(s32, other.s32, t),
-      s48: lerpDouble(s48, other.s48, t),
+      s2: _lerpDouble(s2, other.s2, t),
+      s4: _lerpDouble(s4, other.s4, t),
+      s8: _lerpDouble(s8, other.s8, t),
+      s12: _lerpDouble(s12, other.s12, t),
+      s16: _lerpDouble(s16, other.s16, t),
+      s24: _lerpDouble(s24, other.s24, t),
+      s32: _lerpDouble(s32, other.s32, t),
+      s48: _lerpDouble(s48, other.s48, t),
     );
   }
 }
@@ -129,15 +129,15 @@ class AppRadiusTheme extends ThemeExtension<AppRadiusTheme> {
   AppRadiusTheme lerp(ThemeExtension<AppRadiusTheme>? other, double t) {
     if (other is! AppRadiusTheme) return this;
     return AppRadiusTheme(
-      none: lerpDouble(none, other.none, t),
-      r4: lerpDouble(r4, other.r4, t),
-      r8: lerpDouble(r8, other.r8, t),
-      r12: lerpDouble(r12, other.r12, t),
-      r16: lerpDouble(r16, other.r16, t),
-      r28: lerpDouble(r28, other.r28, t),
-      full: lerpDouble(full, other.full, t),
+      none: _lerpDouble(none, other.none, t),
+      r4: _lerpDouble(r4, other.r4, t),
+      r8: _lerpDouble(r8, other.r8, t),
+      r12: _lerpDouble(r12, other.r12, t),
+      r16: _lerpDouble(r16, other.r16, t),
+      r28: _lerpDouble(r28, other.r28, t),
+      full: _lerpDouble(full, other.full, t),
     );
   }
 }
 
-double lerpDouble(double a, double b, double t) => a + (b - a) * t;
+double _lerpDouble(double a, double b, double t) => a + (b - a) * t;

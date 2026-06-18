@@ -1,4 +1,4 @@
-/// Petfinder spacing scale (base 4).
+/// App spacing scale (base 4).
 ///
 /// Accessible via `Theme.of(context)` through [AppSpacingTheme].
 class AppSpacing {
