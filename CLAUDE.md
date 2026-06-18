@@ -180,6 +180,12 @@ Go Router em `core/router`, separado em `app_router.dart` (rotas) e `app_routes.
 
 ---
 
+## Design
+
+A documentação de design do aplicativo está em `.claude/design/`. **Consulte obrigatoriamente esses arquivos antes de qualquer alteração visual** — cores, tipografia, espaçamentos, componentes e qualquer decisão de UI devem respeitar o que está documentado ali.
+
+---
+
 ## Regras invioláveis (NUNCA)
 
 - ❌ `setState`.
