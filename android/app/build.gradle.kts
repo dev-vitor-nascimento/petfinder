@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "br.com.petfinder"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
