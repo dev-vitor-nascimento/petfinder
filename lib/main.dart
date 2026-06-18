@@ -9,7 +9,7 @@ Future<void> main() async {
 
   await Supabase.initialize(
     url: const String.fromEnvironment('SUPABASE_URL'),
-    publishableKey: const String.fromEnvironment('SUPABASE_ANON_KEY'),
+    publishableKey: const String.fromEnvironment('SUPABASE_PUBLISHABLE_KEY'),
   );
 
   await setupInjector();
